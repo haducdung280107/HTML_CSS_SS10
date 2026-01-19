@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Playfair Display', serif;
+}
+
+.menu-highlight {
+    padding: 60px 10%;
+    text-align: center;
+    background-color: #fff;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #C5A059;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.menu-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.menu-item {
+    flex: 1 1 calc(25% - 20px);
+    min-width: 250px;
+    position: relative;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.menu-item img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.menu-item:hover img {
+    transform: scale(1.1);
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.menu-item:hover .overlay {
+    opacity: 1;
+}
+
+.info {
+    color: white;
+    text-align: center;
+}
+
+.info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+}
+
+.info .price {
+    font-size: 1.2rem;
+    color: #C5A059;
+    font-weight: bold;
+}
+
+@media (max-width: 768px) {
+    .menu-item {
+        flex: 1 1 calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    .menu-item {
+        flex: 1 1 100%;
+    }
+}
+    </style>
+</head>
+<body>
+    <section class="menu-highlight">
+    <h2 class="section-title">Món Ăn Nổi Bật</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="yy.png" alt="Beef Wellington">
+            <div class="overlay">
+                <div class="info">
+                    <h3>Beef Wellington</h3>
+                    <p class="price">$45.00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="oo.png" alt="Grilled Lobster">
+            <div class="overlay">
+                <div class="info">
+                    <h3>Tôm Hùm Nướng</h3>
+                    <p class="price">$60.00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="pp.png" alt="Salmon Salad">
+            <div class="overlay">
+                <div class="info">
+                    <h3>Salad Cá Hồi</h3>
+                    <p class="price">$25.00</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="menu-item">
+            <img src="kk.png" alt="Classic Pizza">
+            <div class="overlay">
+                <div class="info">
+                    <h3>Pizza Thượng Hạng</h3>
+                    <p class="price">$30.00</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+</body>
+</html>
